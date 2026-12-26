@@ -70,6 +70,7 @@
         },
         "websocket": {
             "name": "Estado del Websocket",
+            "summary": "{connected}/{total} conectados · {active}/{total} en uso",
             "websocket": "Websocket #{id}:",
             "initializing": "Iniciando...",
             "connected": "Conectado",
@@ -104,6 +105,7 @@
             "filter": {
                 "name": "Filtro de campañas",
                 "show": "Mostrar:",
+                "search": "Buscar campañas, juegos o recompensas...",
                 "not_linked": "No enlazado",
                 "upcoming": "Próximas",
                 "expired": "Expiradas",
@@ -152,6 +154,7 @@
             },
             "game_name": "Nombre del juego",
             "priority": "Lista de juegos preferidos",
+            "add_all_games": "Añadir todos los juegos",
             "exclude": "Lista de juegos excluidos",
             "reload": "Recargar",
             "reload_text": "La mayoría de los cambios requieren recargar o reiniciar la aplicación para que sean aplicados: "

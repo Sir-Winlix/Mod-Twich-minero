@@ -89,6 +89,7 @@ class GUILoginForm(TypedDict):
 
 class GUIWebsocket(TypedDict):
     name: str
+    summary: str
     websocket: str
     initializing: str
     connected: str
@@ -127,6 +128,7 @@ class GUIChannels(TypedDict):
 class GUIInvFilter(TypedDict):
     name: str
     show: str
+    search: str
     not_linked: str
     upcoming: str
     expired: str
@@ -187,6 +189,7 @@ class GUISettings(TypedDict):
     priority_modes: GUIPriorityModes
     game_name: str
     priority: str
+    add_all_games: str
     exclude: str
     reload: str
     reload_text: str
@@ -318,6 +321,7 @@ default_translation: Translation = {
         },
         "websocket": {
             "name": "Websocket Status",
+            "summary": "{connected}/{total} connected · {active}/{total} used",
             "websocket": "Websocket #{id}:",
             "initializing": "Initializing...",
             "connected": "Connected",
@@ -352,6 +356,7 @@ default_translation: Translation = {
             "filter": {
                 "name": "Filter",
                 "show": "Show:",
+                "search": "Search campaigns, games or rewards...",
                 "not_linked": "Not linked",
                 "upcoming": "Upcoming",
                 "expired": "Expired",
@@ -404,6 +409,7 @@ default_translation: Translation = {
             },
             "game_name": "Game name",
             "priority": "Priority",
+            "add_all_games": "Add all games",
             "exclude": "Exclude",
             "reload": "Reload",
             "reload_text": "Most changes require a reload to take an immediate effect: ",

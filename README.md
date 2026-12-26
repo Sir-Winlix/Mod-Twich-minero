@@ -1,4 +1,12 @@
-# Twitch Drops Miner
+# ModT wich minero (By Sir_Winlix)
+
+This is an independent UI-focused fork of
+[DevilXD/TwitchDropsMiner](https://github.com/DevilXD/TwitchDropsMiner). It refreshes the
+light and dark themes, improves status and progress readability, adds a live websocket
+summary and searchable inventory, smooths inventory relayout while scrolling or resizing,
+reorganizes the settings layout, and adapts reward cards to the available width. The
+original mining behavior is retained. The upstream MIT license and copyright notice are
+preserved in `LICENSE`.
 
 This application allows you to AFK mine timed Twitch drops, without having to worry about switching channels when the one you were watching goes offline, claiming the drops, or even receiving the stream data itself. This helps you save on bandwidth and hassle.
 
@@ -26,6 +34,8 @@ Every several seconds, the application pretends to watch a particular stream by 
 - Make sure to link your Twitch account to game accounts on the [campaigns page](https://www.twitch.tv/drops/campaigns), to enable more games to be mined.
 
 ### Pictures:
+
+The screenshots below show the upstream interface and do not reflect this fork's updated theme.
 
 ![Main](https://user-images.githubusercontent.com/4180725/164298155-c0880ad7-6423-4419-8d73-f3c053730a1b.png)
 ![Inventory](https://user-images.githubusercontent.com/4180725/164298315-81cae0d2-24a4-4822-a056-154fd763c284.png)
