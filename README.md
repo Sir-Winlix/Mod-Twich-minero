@@ -42,7 +42,7 @@ espectadores.
 
 ### Uso
 
-- Descarga y descomprime [la última versión](https://github.com/DevilXD/TwitchDropsMiner/releases).
+- Descarga y descomprime [la última versión](https://github.com/Sir-Winlix/Mod-Twich-minero/releases).
   Se recomienda mantenerla en la carpeta incluida en el archivo.
 - Ejecuta la aplicación e inicia sesión o conecta el minero a tu cuenta de Twitch mediante
   el formulario de inicio de sesión.

@@ -1,24 +1,15 @@
 @echo off
-IF NOT EXIST 7z.exe GOTO NO7Z
-IF NOT EXIST "Twitch Drops Miner" mkdir "Twitch Drops Miner"
-rem Prepare files
-copy /y /v dist\*.exe "Twitch Drops Miner"
-copy /y /v manual.txt "Twitch Drops Miner"
-IF EXIST "Twitch Drops Miner.zip" (
-    rem Add action
-    set action=a
-) ELSE (
-    rem Update action
-    set action=u
-)
-rem Pack and test
-7z %action% "Twitch Drops Miner.zip" "Twitch Drops Miner/" -r
-7z t "Twitch Drops Miner.zip" * -r
-rem Cleanup
-IF EXIST "Twitch Drops Miner" rmdir /s /q "Twitch Drops Miner"
-GOTO EXIT
-:NO7Z
-echo No 7z.exe detected, skipping packaging!
-GOTO EXIT
-:EXIT
-exit %errorlevel%
+set "dirpath=%~dp0"
+pushd "%dirpath%"
+IF NOT EXIST "dist\*.exe" GOTO NOEXE
+powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "$ErrorActionPreference = 'Stop'; $exeFiles = @(Get-ChildItem -Path '.\dist' -Filter '*.exe' -File | ForEach-Object { $_.FullName }); if ($exeFiles.Count -eq 0) { throw 'No built executable found in dist.' }; $archiveFiles = $exeFiles + @((Resolve-Path '.\manual.txt').Path); Compress-Archive -Path $archiveFiles -DestinationPath '.\dist\ModT.wich.minero.Windows.zip' -CompressionLevel Optimal -Force"
+IF ERRORLEVEL 1 GOTO ERROR
+popd
+exit /b 0
+:NOEXE
+echo No built executable found in dist.
+popd
+exit /b 1
+:ERROR
+popd
+exit /b 1

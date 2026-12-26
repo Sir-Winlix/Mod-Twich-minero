@@ -1,6 +1,4 @@
-###################################
-# Twitch Drops Miner (by DevilXD) #
-###################################
+# ModT wich minero (By Sir_Winlix)
 
 Available command line arguments:
 
