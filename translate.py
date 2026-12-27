@@ -190,6 +190,7 @@ class GUISettings(TypedDict):
     game_name: str
     priority: str
     add_all_games: str
+    clear_all_games: str
     exclude: str
     reload: str
     reload_text: str
@@ -410,6 +411,7 @@ default_translation: Translation = {
             "game_name": "Game name",
             "priority": "Priority",
             "add_all_games": "Add all games",
+            "clear_all_games": "Clear all games",
             "exclude": "Exclude",
             "reload": "Reload",
             "reload_text": "Most changes require a reload to take an immediate effect: ",

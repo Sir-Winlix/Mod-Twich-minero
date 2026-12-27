@@ -1973,6 +1973,11 @@ class SettingsPanel:
             command=self.priority_add_all,
             style="Accent.TButton",
         ).grid(column=0, row=6, columnspan=2, sticky="ew", pady=(6, 0))
+        ttk.Button(
+            priority_frame,
+            text=_("gui", "settings", "clear_all_games"),
+            command=self.priority_delete_all,
+        ).grid(column=0, row=7, columnspan=2, sticky="ew", pady=(4, 0))
 
         # Exclude section
         exclude_frame = ttk.LabelFrame(
@@ -2169,6 +2174,14 @@ class SettingsPanel:
         self._priority_list.insert("end", *game_names)
         self._priority_list.see("end")
         self._settings.priority.extend(game_names)
+        self._settings.alter()
+        self.update_priority_choices()
+
+    def priority_delete_all(self) -> None:
+        if not self._settings.priority:
+            return
+        self._priority_list.delete(0, "end")
+        self._settings.priority.clear()
         self._settings.alter()
         self.update_priority_choices()
 

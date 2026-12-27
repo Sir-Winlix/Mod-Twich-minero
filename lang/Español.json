@@ -155,6 +155,7 @@
             "game_name": "Nombre del juego",
             "priority": "Lista de juegos preferidos",
             "add_all_games": "Añadir todos los juegos",
+            "clear_all_games": "Borrar todos los juegos",
             "exclude": "Lista de juegos excluidos",
             "reload": "Recargar",
             "reload_text": "La mayoría de los cambios requieren recargar o reiniciar la aplicación para que sean aplicados: "
